@@ -1,0 +1,4 @@
+<h1>Check the seller before you pay</h1>
+<p>Profile photos on classifieds are often stolen. A quick check takes a minute.</p>
+@aiDetectorWidget
+<p><small>Use the marketplace's protected payment option.</small></p>
